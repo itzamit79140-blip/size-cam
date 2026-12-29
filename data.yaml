@@ -1,0 +1,11 @@
+# YOLO dataset configuration used for training the brain tumor model.
+# Adjust the paths to where the dataset is stored locally / in Colab.
+path: ./dataset_brain_tumor
+train: Train/Images
+val: Valid/Images
+test: Test/Images
+
+names:
+  0: Glioma
+  1: Meningioma
+  2: Pituitary
