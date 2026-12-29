@@ -1,0 +1,17 @@
+# Model weights (large files — keep out of git)
+*.pt
+models/
+
+# Dataset
+dataset*/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Streamlit / OS
+.streamlit/
+.DS_Store
